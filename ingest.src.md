@@ -1,15 +1,15 @@
-❓ No .aidigestignore file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.59.2/packages/svelte/src.
-❓ No .aidigestminify file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.59.2/packages/svelte/src.
+❓ No .aidigestignore file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.60.0/packages/svelte/src.
+❓ No .aidigestminify file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.60.0/packages/svelte/src.
 No custom ignore patterns found.
 🚫 Using default ignore patterns.
 🧹 Whitespace removal enabled (except for whitespace-dependent languages).
-🔍 Scanning directory: /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.59.2/packages/svelte/src
-🔍 Found 428 files in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.59.2/packages/svelte/src
+🔍 Scanning directory: /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.60.0/packages/svelte/src
+🔍 Found 429 files in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.60.0/packages/svelte/src
 ✅ Files aggregated successfully into /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/codebase.src.md
-📚 Total files found: 428
-📎 Files included in output: 428
+📚 Total files found: 429
+📎 Files included in output: 429
 📦 Binary and SVG files included: 0
-🔢 Estimated token counts - Claude models: ~581334 tokens, GPT-4: ~525991 tokens
+🔢 Estimated token counts - Claude models: ~586984 tokens, GPT-4: ~531103 tokens
 📋 Files included in the output:
 1   action/public.d.ts                                            2.5 KB    ( 0.1%) █
 2   ambient.d.ts                                                  13.7 KB   ( 0.7%) █
@@ -20,7 +20,7 @@ No custom ignore patterns found.
 7   compiler/errors.js                                            66.7 KB   ( 3.3%) ██
 8   compiler/index.js                                             7.7 KB    ( 0.4%) █
 9   compiler/legacy.js                                            14.2 KB   ( 0.7%) █
-10  compiler/migrate/index.js                                     57.1 KB   ( 2.9%) █
+10  compiler/migrate/index.js                                     57.1 KB   ( 2.8%) █
 11  compiler/phases/1-parse/acorn.js                              7.9 KB    ( 0.4%) █
 12  compiler/phases/1-parse/index.js                              8.7 KB    ( 0.4%) █
 13  compiler/phases/1-parse/read/context.js                       2.6 KB    ( 0.1%) █
@@ -41,8 +41,8 @@ No custom ignore patterns found.
 28  compiler/phases/2-analyze/css/css-prune.js                    31.9 KB   ( 1.6%) █
 29  compiler/phases/2-analyze/css/css-warn.js                     1.3 KB    ( 0.1%) █
 30  compiler/phases/2-analyze/css/utils.js                        5.5 KB    ( 0.3%) █
-31  compiler/phases/2-analyze/index.js                            38.1 KB   ( 1.9%) █
-32  compiler/phases/2-analyze/types.d.ts                          1.8 KB    ( 0.1%) █
+31  compiler/phases/2-analyze/index.js                            38.2 KB   ( 1.9%) █
+32  compiler/phases/2-analyze/types.d.ts                          2.0 KB    ( 0.1%) █
 33  compiler/phases/2-analyze/visitors/AnimateDirective.js        604 B     ( 0.0%) █
 34  compiler/phases/2-analyze/visitors/ArrowFunctionExpression.js 395 B     ( 0.0%) █
 35  compiler/phases/2-analyze/visitors/AssignmentExpression.js    892 B     ( 0.0%) █
@@ -50,7 +50,7 @@ No custom ignore patterns found.
 37  compiler/phases/2-analyze/visitors/Attribute.js               1.9 KB    ( 0.1%) █
 38  compiler/phases/2-analyze/visitors/AwaitBlock.js              1.5 KB    ( 0.1%) █
 39  compiler/phases/2-analyze/visitors/AwaitExpression.js         3.6 KB    ( 0.2%) █
-40  compiler/phases/2-analyze/visitors/BindDirective.js           8.1 KB    ( 0.4%) █
+40  compiler/phases/2-analyze/visitors/BindDirective.js           8.2 KB    ( 0.4%) █
 41  compiler/phases/2-analyze/visitors/CallExpression.js          8.6 KB    ( 0.4%) █
 42  compiler/phases/2-analyze/visitors/ClassBody.js               4.0 KB    ( 0.2%) █
 43  compiler/phases/2-analyze/visitors/ClassDeclaration.js        909 B     ( 0.0%) █
@@ -58,7 +58,7 @@ No custom ignore patterns found.
 45  compiler/phases/2-analyze/visitors/Component.js               849 B     ( 0.0%) █
 46  compiler/phases/2-analyze/visitors/ConstTag.js                1.6 KB    ( 0.1%) █
 47  compiler/phases/2-analyze/visitors/DebugTag.js                411 B     ( 0.0%) █
-48  compiler/phases/2-analyze/visitors/DeclarationTag.js          2.7 KB    ( 0.1%) █
+48  compiler/phases/2-analyze/visitors/DeclarationTag.js          2.8 KB    ( 0.1%) █
 49  compiler/phases/2-analyze/visitors/EachBlock.js               2.7 KB    ( 0.1%) █
 50  compiler/phases/2-analyze/visitors/ExportDefaultDeclaration.js643 B     ( 0.0%) █
 51  compiler/phases/2-analyze/visitors/ExportNamedDeclaration.js  1.9 KB    ( 0.1%) █
@@ -69,7 +69,7 @@ No custom ignore patterns found.
 56  compiler/phases/2-analyze/visitors/FunctionDeclaration.js     561 B     ( 0.0%) █
 57  compiler/phases/2-analyze/visitors/FunctionExpression.js      375 B     ( 0.0%) █
 58  compiler/phases/2-analyze/visitors/HtmlTag.js                 800 B     ( 0.0%) █
-59  compiler/phases/2-analyze/visitors/Identifier.js              5.0 KB    ( 0.3%) █
+59  compiler/phases/2-analyze/visitors/Identifier.js              6.3 KB    ( 0.3%) █
 60  compiler/phases/2-analyze/visitors/IfBlock.js                 1.6 KB    ( 0.1%) █
 61  compiler/phases/2-analyze/visitors/ImportDeclaration.js       840 B     ( 0.0%) █
 62  compiler/phases/2-analyze/visitors/KeyBlock.js                690 B     ( 0.0%) █
@@ -85,7 +85,7 @@ No custom ignore patterns found.
 72  compiler/phases/2-analyze/visitors/shared/a11y/constants.js   8.2 KB    ( 0.4%) █
 73  compiler/phases/2-analyze/visitors/shared/a11y/index.js       25.5 KB   ( 1.3%) █
 74  compiler/phases/2-analyze/visitors/shared/attribute.js        3.0 KB    ( 0.1%) █
-75  compiler/phases/2-analyze/visitors/shared/component.js        5.0 KB    ( 0.3%) █
+75  compiler/phases/2-analyze/visitors/shared/component.js        5.0 KB    ( 0.2%) █
 76  compiler/phases/2-analyze/visitors/shared/element.js          4.3 KB    ( 0.2%) █
 77  compiler/phases/2-analyze/visitors/shared/fragment.js         353 B     ( 0.0%) █
 78  compiler/phases/2-analyze/visitors/shared/function.js         906 B     ( 0.0%) █
@@ -136,7 +136,7 @@ No custom ignore patterns found.
 123 compiler/phases/3-transform/client/visitors/Comment.js        427 B     ( 0.0%) █
 124 compiler/phases/3-transform/client/visitors/Component.js      450 B     ( 0.0%) █
 125 compiler/phases/3-transform/client/visitors/ConstTag.js       3.3 KB    ( 0.2%) █
-126 compiler/phases/3-transform/client/visitors/DebugTag.js       1.0 KB    ( 0.1%) █
+126 compiler/phases/3-transform/client/visitors/DebugTag.js       1.0 KB    ( 0.0%) █
 127 compiler/phases/3-transform/client/visitors/DeclarationTag.js 3.1 KB    ( 0.2%) █
 128 compiler/phases/3-transform/client/visitors/EachBlock.js      9.9 KB    ( 0.5%) █
 129 compiler/phases/3-transform/client/visitors/ExportNamedDeclaration.js513 B     ( 0.0%) █
@@ -154,7 +154,7 @@ No custom ignore patterns found.
 141 compiler/phases/3-transform/client/visitors/MemberExpression.js690 B     ( 0.0%) █
 142 compiler/phases/3-transform/client/visitors/OnDirective.js    1.0 KB    ( 0.1%) █
 143 compiler/phases/3-transform/client/visitors/Program.js        3.8 KB    ( 0.2%) █
-144 compiler/phases/3-transform/client/visitors/RegularElement.js 25.1 KB   ( 1.3%) █
+144 compiler/phases/3-transform/client/visitors/RegularElement.js 25.1 KB   ( 1.2%) █
 145 compiler/phases/3-transform/client/visitors/RenderTag.js      2.9 KB    ( 0.1%) █
 146 compiler/phases/3-transform/client/visitors/shared/component.js14.6 KB   ( 0.7%) █
 147 compiler/phases/3-transform/client/visitors/shared/declarations.js1.4 KB    ( 0.1%) █
@@ -205,7 +205,7 @@ No custom ignore patterns found.
 192 compiler/phases/3-transform/server/visitors/LabeledStatement.js786 B     ( 0.0%) █
 193 compiler/phases/3-transform/server/visitors/MemberExpression.js608 B     ( 0.0%) █
 194 compiler/phases/3-transform/server/visitors/Program.js        676 B     ( 0.0%) █
-195 compiler/phases/3-transform/server/visitors/PropertyDefinition.js1.0 KB    ( 0.1%) █
+195 compiler/phases/3-transform/server/visitors/PropertyDefinition.js1.0 KB    ( 0.0%) █
 196 compiler/phases/3-transform/server/visitors/RegularElement.js 6.7 KB    ( 0.3%) █
 197 compiler/phases/3-transform/server/visitors/RenderTag.js      1.4 KB    ( 0.1%) █
 198 compiler/phases/3-transform/server/visitors/shared/component.js9.6 KB    ( 0.5%) █
@@ -239,7 +239,7 @@ No custom ignore patterns found.
 226 compiler/preprocess/private.d.ts                              524 B     ( 0.0%) █
 227 compiler/preprocess/public.d.ts                               2.1 KB    ( 0.1%) █
 228 compiler/preprocess/replace_in_code.js                        2.0 KB    ( 0.1%) █
-229 compiler/print/index.js                                       26.1 KB   ( 1.3%) █
+229 compiler/print/index.js                                       26.8 KB   ( 1.3%) █
 230 compiler/print/types.d.ts                                     430 B     ( 0.0%) █
 231 compiler/private.d.ts                                         92 B      ( 0.0%) █
 232 compiler/public.d.ts                                          328 B     ( 0.0%) █
@@ -260,7 +260,7 @@ No custom ignore patterns found.
 247 compiler/utils/sanitize_template_string.js                    199 B     ( 0.0%) █
 248 compiler/utils/slot.js                                        543 B     ( 0.0%) █
 249 compiler/utils/string.js                                      373 B     ( 0.0%) █
-250 compiler/validate-options.js                                  11.5 KB   ( 0.6%) █
+250 compiler/validate-options.js                                  12.2 KB   ( 0.6%) █
 251 compiler/warnings.js                                          34.4 KB   ( 1.7%) █
 252 constants.js                                                  2.1 KB    ( 0.1%) █
 253 easing/index.js                                               6.0 KB    ( 0.3%) █
@@ -270,21 +270,21 @@ No custom ignore patterns found.
 257 html-tree-validation.js                                       8.2 KB    ( 0.4%) █
 258 index-client.js                                               7.9 KB    ( 0.4%) █
 259 index-server.js                                               1.3 KB    ( 0.1%) █
-260 index.d.ts                                                    13.5 KB   ( 0.7%) █
+260 index.d.ts                                                    13.9 KB   ( 0.7%) █
 261 internal/client/constants.js                                  4.1 KB    ( 0.2%) █
 262 internal/client/context.js                                    6.4 KB    ( 0.3%) █
 263 internal/client/custom-renderer/containers.js                 6.2 KB    ( 0.3%) █
 264 internal/client/custom-renderer/cross.js                      4.5 KB    ( 0.2%) █
 265 internal/client/custom-renderer/index.js                      1.2 KB    ( 0.1%) █
 266 internal/client/custom-renderer/state.js                      1.7 KB    ( 0.1%) █
-267 internal/client/custom-renderer/types.d.ts                    5.1 KB    ( 0.3%) █
+267 internal/client/custom-renderer/types.d.ts                    5.1 KB    ( 0.2%) █
 268 internal/client/dev/assign.js                                 1.5 KB    ( 0.1%) █
 269 internal/client/dev/console-log.js                            884 B     ( 0.0%) █
 270 internal/client/dev/css.js                                    608 B     ( 0.0%) █
 271 internal/client/dev/debug.js                                  12.6 KB   ( 0.6%) █
 272 internal/client/dev/elements.js                               2.8 KB    ( 0.1%) █
 273 internal/client/dev/equality.js                               2.5 KB    ( 0.1%) █
-274 internal/client/dev/hmr.js                                    3.0 KB    ( 0.1%) █
+274 internal/client/dev/hmr.js                                    3.2 KB    ( 0.2%) █
 275 internal/client/dev/inspect.js                                1.8 KB    ( 0.1%) █
 276 internal/client/dev/legacy.js                                 672 B     ( 0.0%) █
 277 internal/client/dev/ownership.js                              2.1 KB    ( 0.1%) █
@@ -292,17 +292,17 @@ No custom ignore patterns found.
 279 internal/client/dev/validation.js                             478 B     ( 0.0%) █
 280 internal/client/dom/blocks/async.js                           1.9 KB    ( 0.1%) █
 281 internal/client/dom/blocks/await.js                           7.0 KB    ( 0.3%) █
-282 internal/client/dom/blocks/boundary.js                        14.4 KB   ( 0.7%) █
+282 internal/client/dom/blocks/boundary.js                        16.4 KB   ( 0.8%) █
 283 internal/client/dom/blocks/branches.js                        6.0 KB    ( 0.3%) █
 284 internal/client/dom/blocks/css-props.js                       1.5 KB    ( 0.1%) █
-285 internal/client/dom/blocks/each.js                            20.8 KB   ( 1.0%) █
+285 internal/client/dom/blocks/each.js                            21.0 KB   ( 1.0%) █
 286 internal/client/dom/blocks/html.js                            5.5 KB    ( 0.3%) █
 287 internal/client/dom/blocks/if.js                              1.7 KB    ( 0.1%) █
 288 internal/client/dom/blocks/key.js                             974 B     ( 0.0%) █
 289 internal/client/dom/blocks/slot.js                            2.0 KB    ( 0.1%) █
 290 internal/client/dom/blocks/snippet.js                         4.9 KB    ( 0.2%) █
 291 internal/client/dom/blocks/svelte-component.js                1.6 KB    ( 0.1%) █
-292 internal/client/dom/blocks/svelte-element.js                  4.4 KB    ( 0.2%) █
+292 internal/client/dom/blocks/svelte-element.js                  5.2 KB    ( 0.3%) █
 293 internal/client/dom/blocks/svelte-head.js                     2.1 KB    ( 0.1%) █
 294 internal/client/dom/css.js                                    1.6 KB    ( 0.1%) █
 295 internal/client/dom/elements/actions.js                       1.3 KB    ( 0.1%) █
@@ -313,7 +313,7 @@ No custom ignore patterns found.
 300 internal/client/dom/elements/bindings/media.js                5.9 KB    ( 0.3%) █
 301 internal/client/dom/elements/bindings/navigator.js            288 B     ( 0.0%) █
 302 internal/client/dom/elements/bindings/props.js                612 B     ( 0.0%) █
-303 internal/client/dom/elements/bindings/select.js               7.3 KB    ( 0.4%) █
+303 internal/client/dom/elements/bindings/select.js               7.5 KB    ( 0.4%) █
 304 internal/client/dom/elements/bindings/shared.js               2.1 KB    ( 0.1%) █
 305 internal/client/dom/elements/bindings/size.js                 2.7 KB    ( 0.1%) █
 306 internal/client/dom/elements/bindings/this.js                 2.8 KB    ( 0.1%) █
@@ -322,44 +322,44 @@ No custom ignore patterns found.
 309 internal/client/dom/elements/class.js                         2.0 KB    ( 0.1%) █
 310 internal/client/dom/elements/custom-element.js                8.9 KB    ( 0.4%) █
 311 internal/client/dom/elements/customizable-select.js           2.7 KB    ( 0.1%) █
-312 internal/client/dom/elements/events.js                        15.4 KB   ( 0.8%) █
+312 internal/client/dom/elements/events.js                        15.6 KB   ( 0.8%) █
 313 internal/client/dom/elements/misc.js                          1.5 KB    ( 0.1%) █
 314 internal/client/dom/elements/style.js                         2.1 KB    ( 0.1%) █
-315 internal/client/dom/elements/transitions.js                   13.2 KB   ( 0.7%) █
+315 internal/client/dom/elements/transitions.js                   14.0 KB   ( 0.7%) █
 316 internal/client/dom/hydration.js                              3.1 KB    ( 0.2%) █
-317 internal/client/dom/legacy/event-modifiers.js                 3.0 KB    ( 0.2%) █
+317 internal/client/dom/legacy/event-modifiers.js                 3.0 KB    ( 0.1%) █
 318 internal/client/dom/legacy/lifecycle.js                       1.9 KB    ( 0.1%) █
 319 internal/client/dom/legacy/misc.js                            1.8 KB    ( 0.1%) █
-320 internal/client/dom/operations.js                             19.7 KB   ( 1.0%) █
+320 internal/client/dom/operations.js                             20.2 KB   ( 1.0%) █
 321 internal/client/dom/reconciler.js                             808 B     ( 0.0%) █
 322 internal/client/dom/task.js                                   1.4 KB    ( 0.1%) █
 323 internal/client/dom/template.js                               10.6 KB   ( 0.5%) █
 324 internal/client/dom/types.d.ts                                170 B     ( 0.0%) █
 325 internal/client/error-handling.js                             3.1 KB    ( 0.2%) █
 326 internal/client/error-handling.test.ts                        1.2 KB    ( 0.1%) █
-327 internal/client/errors.js                                     17.6 KB   ( 0.9%) █
+327 internal/client/errors.js                                     18.2 KB   ( 0.9%) █
 328 internal/client/hydratable.js                                 672 B     ( 0.0%) █
 329 internal/client/index.js                                      5.7 KB    ( 0.3%) █
 330 internal/client/legacy.js                                     995 B     ( 0.0%) █
 331 internal/client/loop.js                                       991 B     ( 0.0%) █
 332 internal/client/proxy.js                                      9.9 KB    ( 0.5%) █
 333 internal/client/proxy.test.ts                                 2.7 KB    ( 0.1%) █
-334 internal/client/reactivity/async.js                           13.4 KB   ( 0.7%) █
-335 internal/client/reactivity/batch.js                           60.3 KB   ( 3.0%) ██
-336 internal/client/reactivity/deriveds.js                        15.6 KB   ( 0.8%) █
-337 internal/client/reactivity/effects.js                         17.9 KB   ( 0.9%) █
+334 internal/client/reactivity/async.js                           13.7 KB   ( 0.7%) █
+335 internal/client/reactivity/batch.js                           60.9 KB   ( 3.0%) ██
+336 internal/client/reactivity/deriveds.js                        16.1 KB   ( 0.8%) █
+337 internal/client/reactivity/effects.js                         18.4 KB   ( 0.9%) █
 338 internal/client/reactivity/equality.js                        488 B     ( 0.0%) █
 339 internal/client/reactivity/props.js                           11.2 KB   ( 0.6%) █
-340 internal/client/reactivity/sources.js                         8.4 KB    ( 0.4%) █
+340 internal/client/reactivity/sources.js                         9.0 KB    ( 0.4%) █
 341 internal/client/reactivity/status.js                          765 B     ( 0.0%) █
 342 internal/client/reactivity/store.js                           5.9 KB    ( 0.3%) █
 343 internal/client/reactivity/types.d.ts                         5.5 KB    ( 0.3%) █
-344 internal/client/render.js                                     9.3 KB    ( 0.5%) █
-345 internal/client/runtime.js                                    51.3 KB   ( 2.6%) █
-346 internal/client/timing.js                                     565 B     ( 0.0%) █
-347 internal/client/types.d.ts                                    5.8 KB    ( 0.3%) █
+344 internal/client/render.js                                     9.4 KB    ( 0.5%) █
+345 internal/client/runtime.js                                    58.1 KB   ( 2.9%) █
+346 internal/client/timing.js                                     1.0 KB    ( 0.1%) █
+347 internal/client/types.d.ts                                    6.5 KB    ( 0.3%) █
 348 internal/client/validate.js                                   1.5 KB    ( 0.1%) █
-349 internal/client/warnings.js                                   11.5 KB   ( 0.6%) █
+349 internal/client/warnings.js                                   12.2 KB   ( 0.6%) █
 350 internal/disclose-version.js                                  218 B     ( 0.0%) █
 351 internal/flags/async.js                                       117 B     ( 0.0%) █
 352 internal/flags/custom-renderer-server.js                      676 B     ( 0.0%) █
@@ -381,62 +381,63 @@ No custom ignore patterns found.
 368 internal/server/hydratable.test.ts                            1.1 KB    ( 0.1%) █
 369 internal/server/hydration.js                                  348 B     ( 0.0%) █
 370 internal/server/index.js                                      14.0 KB   ( 0.7%) █
-371 internal/server/render-context.js                             2.2 KB    ( 0.1%) █
-372 internal/server/renderer.js                                   25.0 KB   ( 1.3%) █
-373 internal/server/renderer.test.ts                              20.5 KB   ( 1.0%) █
-374 internal/server/types.d.ts                                    902 B     ( 0.0%) █
-375 internal/server/warnings.js                                   843 B     ( 0.0%) █
-376 internal/shared/attributes.js                                 5.0 KB    ( 0.3%) █
-377 internal/shared/clone.js                                      3.3 KB    ( 0.2%) █
-378 internal/shared/clone.test.ts                                 3.5 KB    ( 0.2%) █
-379 internal/shared/context.js                                    1.2 KB    ( 0.1%) █
-380 internal/shared/dev.js                                        1.5 KB    ( 0.1%) █
-381 internal/shared/errors.js                                     6.5 KB    ( 0.3%) █
-382 internal/shared/types.d.ts                                    311 B     ( 0.0%) █
-383 internal/shared/utils.js                                      3.9 KB    ( 0.2%) █
-384 internal/shared/utils.test.ts                                 770 B     ( 0.0%) █
-385 internal/shared/validate.js                                   1.0 KB    ( 0.1%) █
-386 internal/shared/warnings.js                                   1.3 KB    ( 0.1%) █
-387 internal/types.d.ts                                           362 B     ( 0.0%) █
-388 legacy/legacy-client.js                                       7.9 KB    ( 0.4%) █
-389 legacy/legacy-server.js                                       3.3 KB    ( 0.2%) █
-390 motion/index.js                                               897 B     ( 0.0%) █
-391 motion/private.d.ts                                           181 B     ( 0.0%) █
-392 motion/public.d.ts                                            3.6 KB    ( 0.2%) █
-393 motion/spring.js                                              9.4 KB    ( 0.5%) █
-394 motion/tweened.js                                             6.3 KB    ( 0.3%) █
-395 motion/utils.js                                               178 B     ( 0.0%) █
-396 reactivity/create-subscriber.js                               3.1 KB    ( 0.2%) █
-397 reactivity/date.js                                            3.0 KB    ( 0.1%) █
-398 reactivity/date.test.ts                                       12.2 KB   ( 0.6%) █
-399 reactivity/index-client.js                                    365 B     ( 0.0%) █
-400 reactivity/index-server.js                                    514 B     ( 0.0%) █
-401 reactivity/map.js                                             6.0 KB    ( 0.3%) █
-402 reactivity/map.test.ts                                        5.3 KB    ( 0.3%) █
-403 reactivity/media-query.js                                     1.9 KB    ( 0.1%) █
-404 reactivity/reactive-value.js                                  407 B     ( 0.0%) █
-405 reactivity/set.js                                             4.8 KB    ( 0.2%) █
-406 reactivity/set.test.ts                                        2.3 KB    ( 0.1%) █
-407 reactivity/url-search-params.js                               4.2 KB    ( 0.2%) █
-408 reactivity/url-search-params.test.ts                          4.5 KB    ( 0.2%) █
-409 reactivity/url.js                                             4.9 KB    ( 0.2%) █
-410 reactivity/url.test.ts                                        5.4 KB    ( 0.3%) █
-411 reactivity/window/index.js                                    4.1 KB    ( 0.2%) █
-412 renderer/index-server.js                                      757 B     ( 0.0%) █
-413 renderer/index.js                                             157 B     ( 0.0%) █
-414 renderer/public.d.ts                                          202 B     ( 0.0%) █
-415 server/index.d.ts                                             1.2 KB    ( 0.1%) █
-416 server/index.js                                               84 B      ( 0.0%) █
-417 server/public.d.ts                                            456 B     ( 0.0%) █
-418 store/index-client.js                                         3.1 KB    ( 0.2%) █
-419 store/index-server.js                                         1.8 KB    ( 0.1%) █
-420 store/private.d.ts                                            549 B     ( 0.0%) █
-421 store/public.d.ts                                             1.5 KB    ( 0.1%) █
-422 store/shared/index.js                                         4.8 KB    ( 0.2%) █
-423 store/utils.js                                                910 B     ( 0.0%) █
-424 transition/index.js                                           9.8 KB    ( 0.5%) █
-425 transition/public.d.ts                                        1.1 KB    ( 0.1%) █
-426 utils.js                                                      9.1 KB    ( 0.5%) █
-427 utils.test.ts                                                 1.5 KB    ( 0.1%) █
-428 version.js                                                    207 B     ( 0.0%) █
+371 internal/server/init-operations.js                            263 B     ( 0.0%) █
+372 internal/server/render-context.js                             2.2 KB    ( 0.1%) █
+373 internal/server/renderer.js                                   25.0 KB   ( 1.2%) █
+374 internal/server/renderer.test.ts                              20.5 KB   ( 1.0%) █
+375 internal/server/types.d.ts                                    902 B     ( 0.0%) █
+376 internal/server/warnings.js                                   843 B     ( 0.0%) █
+377 internal/shared/attributes.js                                 5.0 KB    ( 0.2%) █
+378 internal/shared/clone.js                                      3.3 KB    ( 0.2%) █
+379 internal/shared/clone.test.ts                                 3.5 KB    ( 0.2%) █
+380 internal/shared/context.js                                    1.2 KB    ( 0.1%) █
+381 internal/shared/dev.js                                        1.5 KB    ( 0.1%) █
+382 internal/shared/errors.js                                     6.5 KB    ( 0.3%) █
+383 internal/shared/types.d.ts                                    311 B     ( 0.0%) █
+384 internal/shared/utils.js                                      3.9 KB    ( 0.2%) █
+385 internal/shared/utils.test.ts                                 770 B     ( 0.0%) █
+386 internal/shared/validate.js                                   1.0 KB    ( 0.0%) █
+387 internal/shared/warnings.js                                   1.3 KB    ( 0.1%) █
+388 internal/types.d.ts                                           362 B     ( 0.0%) █
+389 legacy/legacy-client.js                                       7.9 KB    ( 0.4%) █
+390 legacy/legacy-server.js                                       3.3 KB    ( 0.2%) █
+391 motion/index.js                                               897 B     ( 0.0%) █
+392 motion/private.d.ts                                           181 B     ( 0.0%) █
+393 motion/public.d.ts                                            3.6 KB    ( 0.2%) █
+394 motion/spring.js                                              9.4 KB    ( 0.5%) █
+395 motion/tweened.js                                             6.3 KB    ( 0.3%) █
+396 motion/utils.js                                               178 B     ( 0.0%) █
+397 reactivity/create-subscriber.js                               3.1 KB    ( 0.2%) █
+398 reactivity/date.js                                            3.0 KB    ( 0.1%) █
+399 reactivity/date.test.ts                                       12.2 KB   ( 0.6%) █
+400 reactivity/index-client.js                                    365 B     ( 0.0%) █
+401 reactivity/index-server.js                                    514 B     ( 0.0%) █
+402 reactivity/map.js                                             6.0 KB    ( 0.3%) █
+403 reactivity/map.test.ts                                        5.3 KB    ( 0.3%) █
+404 reactivity/media-query.js                                     2.2 KB    ( 0.1%) █
+405 reactivity/reactive-value.js                                  422 B     ( 0.0%) █
+406 reactivity/set.js                                             4.8 KB    ( 0.2%) █
+407 reactivity/set.test.ts                                        2.3 KB    ( 0.1%) █
+408 reactivity/url-search-params.js                               4.2 KB    ( 0.2%) █
+409 reactivity/url-search-params.test.ts                          4.5 KB    ( 0.2%) █
+410 reactivity/url.js                                             4.9 KB    ( 0.2%) █
+411 reactivity/url.test.ts                                        5.4 KB    ( 0.3%) █
+412 reactivity/window/index.js                                    4.1 KB    ( 0.2%) █
+413 renderer/index-server.js                                      757 B     ( 0.0%) █
+414 renderer/index.js                                             157 B     ( 0.0%) █
+415 renderer/public.d.ts                                          202 B     ( 0.0%) █
+416 server/index.d.ts                                             1.2 KB    ( 0.1%) █
+417 server/index.js                                               84 B      ( 0.0%) █
+418 server/public.d.ts                                            456 B     ( 0.0%) █
+419 store/index-client.js                                         3.1 KB    ( 0.2%) █
+420 store/index-server.js                                         1.8 KB    ( 0.1%) █
+421 store/private.d.ts                                            549 B     ( 0.0%) █
+422 store/public.d.ts                                             1.5 KB    ( 0.1%) █
+423 store/shared/index.js                                         4.8 KB    ( 0.2%) █
+424 store/utils.js                                                910 B     ( 0.0%) █
+425 transition/index.js                                           9.8 KB    ( 0.5%) █
+426 transition/public.d.ts                                        1.1 KB    ( 0.1%) █
+427 utils.js                                                      9.1 KB    ( 0.5%) █
+428 utils.test.ts                                                 1.5 KB    ( 0.1%) █
+429 version.js                                                    207 B     ( 0.0%) █
 ✅ Done! Wrote code base to /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/codebase.src.md
