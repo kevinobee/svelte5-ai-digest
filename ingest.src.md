@@ -1,15 +1,15 @@
-❓ No .aidigestignore file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.60.2/packages/svelte/src.
-❓ No .aidigestminify file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.60.2/packages/svelte/src.
+❓ No .aidigestignore file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.61.0/packages/svelte/src.
+❓ No .aidigestminify file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.61.0/packages/svelte/src.
 No custom ignore patterns found.
 🚫 Using default ignore patterns.
 🧹 Whitespace removal enabled (except for whitespace-dependent languages).
-🔍 Scanning directory: /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.60.2/packages/svelte/src
-🔍 Found 432 files in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.60.2/packages/svelte/src
+🔍 Scanning directory: /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.61.0/packages/svelte/src
+🔍 Found 432 files in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.61.0/packages/svelte/src
 ✅ Files aggregated successfully into /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/codebase.src.md
 📚 Total files found: 432
 📎 Files included in output: 432
 📦 Binary and SVG files included: 0
-🔢 Estimated token counts - Claude models: ~594954 tokens, GPT-4: ~538314 tokens
+🔢 Estimated token counts - Claude models: ~595930 tokens, GPT-4: ~539197 tokens
 📋 Files included in the output:
 1   action/public.d.ts                                            2.5 KB    ( 0.1%) █
 2   ambient.d.ts                                                  14.0 KB   ( 0.7%) █
@@ -20,7 +20,7 @@ No custom ignore patterns found.
 7   compiler/errors.js                                            67.1 KB   ( 3.3%) ██
 8   compiler/index.js                                             7.7 KB    ( 0.4%) █
 9   compiler/legacy.js                                            14.2 KB   ( 0.7%) █
-10  compiler/migrate/index.js                                     58.3 KB   ( 2.8%) █
+10  compiler/migrate/index.js                                     59.2 KB   ( 2.9%) █
 11  compiler/phases/1-parse/acorn.js                              8.0 KB    ( 0.4%) █
 12  compiler/phases/1-parse/index.js                              8.7 KB    ( 0.4%) █
 13  compiler/phases/1-parse/read/context.js                       2.6 KB    ( 0.1%) █
@@ -83,7 +83,7 @@ No custom ignore patterns found.
 70  compiler/phases/2-analyze/visitors/RegularElement.js          7.0 KB    ( 0.3%) █
 71  compiler/phases/2-analyze/visitors/RenderTag.js               1.8 KB    ( 0.1%) █
 72  compiler/phases/2-analyze/visitors/shared/a11y/constants.js   8.2 KB    ( 0.4%) █
-73  compiler/phases/2-analyze/visitors/shared/a11y/index.js       25.6 KB   ( 1.3%) █
+73  compiler/phases/2-analyze/visitors/shared/a11y/index.js       25.6 KB   ( 1.2%) █
 74  compiler/phases/2-analyze/visitors/shared/attribute.js        3.0 KB    ( 0.1%) █
 75  compiler/phases/2-analyze/visitors/shared/component.js        5.0 KB    ( 0.2%) █
 76  compiler/phases/2-analyze/visitors/shared/element.js          4.3 KB    ( 0.2%) █
@@ -183,7 +183,7 @@ No custom ignore patterns found.
 170 compiler/phases/3-transform/client/visitors/UpdateExpression.js1.5 KB    ( 0.1%) █
 171 compiler/phases/3-transform/client/visitors/UseDirective.js   1.1 KB    ( 0.1%) █
 172 compiler/phases/3-transform/client/visitors/VariableDeclaration.js11.8 KB   ( 0.6%) █
-173 compiler/phases/3-transform/css/index.js                      12.7 KB   ( 0.6%) █
+173 compiler/phases/3-transform/css/index.js                      13.6 KB   ( 0.7%) █
 174 compiler/phases/3-transform/index.js                          3.4 KB    ( 0.2%) █
 175 compiler/phases/3-transform/server/transform-server.js        12.8 KB   ( 0.6%) █
 176 compiler/phases/3-transform/server/types.d.ts                 1.6 KB    ( 0.1%) █
@@ -272,8 +272,8 @@ No custom ignore patterns found.
 259 html-tree-validation.js                                       8.2 KB    ( 0.4%) █
 260 index-client.js                                               7.9 KB    ( 0.4%) █
 261 index-server.js                                               1.3 KB    ( 0.1%) █
-262 index.d.ts                                                    13.9 KB   ( 0.7%) █
-263 internal/client/constants.js                                  4.1 KB    ( 0.2%) █
+262 index.d.ts                                                    14.1 KB   ( 0.7%) █
+263 internal/client/constants.js                                  4.0 KB    ( 0.2%) █
 264 internal/client/context.js                                    6.4 KB    ( 0.3%) █
 265 internal/client/custom-renderer/containers.js                 6.2 KB    ( 0.3%) █
 266 internal/client/custom-renderer/cross.js                      4.5 KB    ( 0.2%) █
@@ -283,7 +283,7 @@ No custom ignore patterns found.
 270 internal/client/dev/assign.js                                 1.5 KB    ( 0.1%) █
 271 internal/client/dev/console-log.js                            884 B     ( 0.0%) █
 272 internal/client/dev/css.js                                    608 B     ( 0.0%) █
-273 internal/client/dev/debug.js                                  12.6 KB   ( 0.6%) █
+273 internal/client/dev/debug.js                                  7.6 KB    ( 0.4%) █
 274 internal/client/dev/elements.js                               2.8 KB    ( 0.1%) █
 275 internal/client/dev/equality.js                               2.5 KB    ( 0.1%) █
 276 internal/client/dev/hmr.js                                    3.2 KB    ( 0.2%) █
@@ -295,9 +295,9 @@ No custom ignore patterns found.
 282 internal/client/dom/blocks/async.js                           2.0 KB    ( 0.1%) █
 283 internal/client/dom/blocks/await.js                           7.5 KB    ( 0.4%) █
 284 internal/client/dom/blocks/boundary.js                        15.3 KB   ( 0.7%) █
-285 internal/client/dom/blocks/branches.js                        6.0 KB    ( 0.3%) █
+285 internal/client/dom/blocks/branches.js                        6.3 KB    ( 0.3%) █
 286 internal/client/dom/blocks/css-props.js                       1.5 KB    ( 0.1%) █
-287 internal/client/dom/blocks/each.js                            21.0 KB   ( 1.0%) █
+287 internal/client/dom/blocks/each.js                            21.5 KB   ( 1.0%) █
 288 internal/client/dom/blocks/html.js                            5.5 KB    ( 0.3%) █
 289 internal/client/dom/blocks/if.js                              1.7 KB    ( 0.1%) █
 290 internal/client/dom/blocks/key.js                             974 B     ( 0.0%) █
@@ -347,21 +347,21 @@ No custom ignore patterns found.
 334 internal/client/proxy.js                                      10.8 KB   ( 0.5%) █
 335 internal/client/proxy.test.ts                                 8.1 KB    ( 0.4%) █
 336 internal/client/reactivity/async.js                           13.4 KB   ( 0.7%) █
-337 internal/client/reactivity/batch.js                           62.4 KB   ( 3.0%) ██
+337 internal/client/reactivity/batch.js                           66.2 KB   ( 3.2%) ██
 338 internal/client/reactivity/deriveds.js                        16.5 KB   ( 0.8%) █
-339 internal/client/reactivity/effects.js                         18.7 KB   ( 0.9%) █
+339 internal/client/reactivity/effects.js                         19.2 KB   ( 0.9%) █
 340 internal/client/reactivity/equality.js                        488 B     ( 0.0%) █
-341 internal/client/reactivity/props.js                           11.2 KB   ( 0.5%) █
+341 internal/client/reactivity/props.js                           11.0 KB   ( 0.5%) █
 342 internal/client/reactivity/sources.js                         9.1 KB    ( 0.4%) █
 343 internal/client/reactivity/status.js                          765 B     ( 0.0%) █
 344 internal/client/reactivity/store.js                           5.9 KB    ( 0.3%) █
-345 internal/client/reactivity/types.d.ts                         5.5 KB    ( 0.3%) █
+345 internal/client/reactivity/types.d.ts                         5.6 KB    ( 0.3%) █
 346 internal/client/render.js                                     9.4 KB    ( 0.5%) █
-347 internal/client/runtime.js                                    58.3 KB   ( 2.8%) █
-348 internal/client/timing.js                                     1.0 KB    ( 0.1%) █
+347 internal/client/runtime.js                                    59.0 KB   ( 2.9%) █
+348 internal/client/timing.js                                     1.0 KB    ( 0.0%) █
 349 internal/client/types.d.ts                                    6.5 KB    ( 0.3%) █
 350 internal/client/validate.js                                   1.5 KB    ( 0.1%) █
-351 internal/client/warnings.js                                   12.2 KB   ( 0.6%) █
+351 internal/client/warnings.js                                   12.8 KB   ( 0.6%) █
 352 internal/disclose-version.js                                  218 B     ( 0.0%) █
 353 internal/flags/async.js                                       117 B     ( 0.0%) █
 354 internal/flags/custom-renderer-server.js                      676 B     ( 0.0%) █
@@ -401,7 +401,7 @@ No custom ignore patterns found.
 388 internal/shared/validate.js                                   1.4 KB    ( 0.1%) █
 389 internal/shared/validate.test.ts                              1007 B    ( 0.0%) █
 390 internal/shared/warnings.js                                   1.3 KB    ( 0.1%) █
-391 internal/types.d.ts                                           362 B     ( 0.0%) █
+391 internal/types.d.ts                                           352 B     ( 0.0%) █
 392 legacy/legacy-client.js                                       7.9 KB    ( 0.4%) █
 393 legacy/legacy-server.js                                       3.3 KB    ( 0.2%) █
 394 motion/index.js                                               897 B     ( 0.0%) █
