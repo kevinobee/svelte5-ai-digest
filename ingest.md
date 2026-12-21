@@ -1,15 +1,15 @@
-❓ No .aidigestignore file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.62.0/documentation/docs.
-❓ No .aidigestminify file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.62.0/documentation/docs.
+❓ No .aidigestignore file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.63.0/documentation/docs.
+❓ No .aidigestminify file found in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.63.0/documentation/docs.
 No custom ignore patterns found.
 🚫 Using default ignore patterns.
 🧹 Whitespace removal enabled (except for whitespace-dependent languages).
-🔍 Scanning directory: /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.62.0/documentation/docs
-🔍 Found 108 files in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.62.0/documentation/docs
+🔍 Scanning directory: /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.63.0/documentation/docs
+🔍 Found 108 files in /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/svelte/svelte-svelte-5.63.0/documentation/docs
 ✅ Files aggregated successfully into /home/runner/work/svelte5-ai-digest/svelte5-ai-digest/codebase.md
 📚 Total files found: 108
 📎 Files included in output: 108
 📦 Binary and SVG files included: 0
-🔢 Estimated token counts - Claude models: ~123911 tokens, GPT-4: ~112115 tokens
+🔢 Estimated token counts - Claude models: ~124357 tokens, GPT-4: ~112518 tokens
 📋 Files included in the output:
 1   01-introduction/01-overview.md                  1003 B    ( 0.2%) █
 2   01-introduction/02-getting-started.md           2.1 KB    ( 0.5%) █
@@ -17,10 +17,10 @@ No custom ignore patterns found.
 4   01-introduction/04-svelte-js-files.md           524 B     ( 0.1%) █
 5   01-introduction/index.md                        67 B      ( 0.0%) █
 6   02-runes/01-what-are-runes.md                   896 B     ( 0.2%) █
-7   02-runes/02-$state.md                           9.8 KB    ( 2.3%) █
-8   02-runes/03-$derived.md                         5.4 KB    ( 1.3%) █
-9   02-runes/04-$effect.md                          14.0 KB   ( 3.3%) ██
-10  02-runes/05-$props.md                           6.2 KB    ( 1.5%) █
+7   02-runes/02-$state.md                           10.1 KB   ( 2.3%) █
+8   02-runes/03-$derived.md                         5.8 KB    ( 1.4%) █
+9   02-runes/04-$effect.md                          14.0 KB   ( 3.2%) ██
+10  02-runes/05-$props.md                           6.2 KB    ( 1.4%) █
 11  02-runes/06-$bindable.md                        2.3 KB    ( 0.5%) █
 12  02-runes/07-$inspect.md                         2.6 KB    ( 0.6%) █
 13  02-runes/08-$host.md                            1.3 KB    ( 0.3%) █
@@ -37,7 +37,7 @@ No custom ignore patterns found.
 24  03-template-syntax/10-@const.md                 520 B     ( 0.1%) █
 25  03-template-syntax/11-@debug.md                 994 B     ( 0.2%) █
 26  03-template-syntax/11-declaration-tags.md       2.0 KB    ( 0.5%) █
-27  03-template-syntax/12-bind.md                   17.4 KB   ( 4.1%) ██
+27  03-template-syntax/12-bind.md                   17.4 KB   ( 4.0%) ██
 28  03-template-syntax/13-use.md                    2.0 KB    ( 0.5%) █
 29  03-template-syntax/14-transition.md             5.5 KB    ( 1.3%) █
 30  03-template-syntax/15-in-and-out.md             736 B     ( 0.2%) █
@@ -54,7 +54,7 @@ No custom ignore patterns found.
 41  05-special-elements/01-svelte-boundary.md       5.8 KB    ( 1.3%) █
 42  05-special-elements/02-svelte-window.md         1.3 KB    ( 0.3%) █
 43  05-special-elements/03-svelte-document.md       810 B     ( 0.2%) █
-44  05-special-elements/04-svelte-body.md           661 B     ( 0.2%) █
+44  05-special-elements/04-svelte-body.md           661 B     ( 0.1%) █
 45  05-special-elements/05-svelte-head.md           634 B     ( 0.1%) █
 46  05-special-elements/06-svelte-element.md        1.8 KB    ( 0.4%) █
 47  05-special-elements/07-svelte-options.md        1.8 KB    ( 0.4%) █
@@ -72,15 +72,15 @@ No custom ignore patterns found.
 59  07-misc/03-typescript.md                        9.7 KB    ( 2.2%) █
 60  07-misc/04-custom-elements.md                   8.4 KB    ( 2.0%) █
 61  07-misc/05-browser-support.md                   1.5 KB    ( 0.3%) █
-62  07-misc/06-v4-migration-guide.md                11.9 KB   ( 2.8%) █
+62  07-misc/06-v4-migration-guide.md                11.9 KB   ( 2.7%) █
 63  07-misc/07-v5-migration-guide.md                45.2 KB   (10.5%) █████
-64  07-misc/08-custom-renderers.md                  21.3 KB   ( 5.0%) ██
+64  07-misc/08-custom-renderers.md                  21.3 KB   ( 4.9%) ██
 65  07-misc/99-faq.md                               10.0 KB   ( 2.3%) █
 66  07-misc/index.md                                51 B      ( 0.0%) █
 67  98-reference/.generated/client-errors.md        11.6 KB   ( 2.7%) █
 68  98-reference/.generated/client-warnings.md      13.9 KB   ( 3.2%) ██
-69  98-reference/.generated/compile-errors.md       25.6 KB   ( 5.9%) ███
-70  98-reference/.generated/compile-warnings.md     35.6 KB   ( 8.3%) ████
+69  98-reference/.generated/compile-errors.md       25.8 KB   ( 6.0%) ███
+70  98-reference/.generated/compile-warnings.md     36.2 KB   ( 8.4%) ████
 71  98-reference/.generated/server-errors.md        2.7 KB    ( 0.6%) █
 72  98-reference/.generated/server-warnings.md      1017 B    ( 0.2%) █
 73  98-reference/.generated/shared-errors.md        4.1 KB    ( 1.0%) █
